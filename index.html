@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="เช็กคิวว่างล้างรถ PJ Exclusive Car Detailing ล่วงหน้า 7 วันทำการ โทรจอง 081-861-9765">
+<link rel="icon" href="logo-bw.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>คิวว่าง · PJ Exclusive Car Detailing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@200;300;400;500&family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;font:16px/1.65 "IBM Plex Sans Thai",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Kanit,"IBM Plex Sans Thai",sans-serif;font-weight:400;line-height:1.08;margin:0}
+button,input,select{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:0;border:0;padding:0 18px;background:none}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.clock b i{font-style:normal;animation:blink 2s steps(1) infinite}@keyframes blink{50%{opacity:.2}}
+.call{text-decoration:none;color:inherit;display:block}.call small{display:flex;align-items:center;gap:8px}.call svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8}
+.slot b em{font-style:normal}body:not(.adm) .slot{cursor:default}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;width:100%}.legend i{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:6px;border:1px solid currentColor}
+.admin{margin-top:40px;padding-top:24px;border-top:1px solid #ccc}.btn{background:#000;color:#fff}.ghost{border:1px solid currentColor}.warn{background:#000;color:#fff;text-decoration:underline}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}label{display:grid;gap:4px;font-size:14px;opacity:.85}
+input,select{min-height:44px;border:1px solid #999;border-radius:0;padding:0 12px;background:#fff;color:#000;width:100%}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin:14px 0}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chips label{display:flex;align-items:center;gap:6px;border:1px solid #999;padding:0 10px;min-height:44px}.chips input{width:auto;min-height:0}
+dialog{border:1px solid #000;padding:0;width:min(520px,calc(100vw - 24px));background:#fff;color:#000}dialog::backdrop{background:rgba(0,0,0,.6)}
+.dlg{padding:24px}.dlg h3{font-size:28px;font-weight:500;margin-bottom:4px}.bk{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 8px 8px 12px;margin:8px 0;border:1px solid #ddd}.bk small{display:block;opacity:.7}.mut{opacity:.7}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#000;color:#fff;padding:10px 18px;display:none;z-index:9;border:1px solid #fff}
+@media(prefers-reduced-motion:reduce){.clock b i{animation:none}*{transition:none!important}}
+
+:root{color-scheme:dark}body{background:#000;color:#fff}
+.wrap{max-width:1000px;margin:0 auto;padding:22px 18px 110px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #222;padding-bottom:16px}
+.bar h1{font-size:14px;font-weight:300;letter-spacing:4px;text-transform:uppercase;color:#bbb}
+.bar span{font-size:13px;color:#777}
+.hero{text-align:center;padding:clamp(30px,6vw,64px) 0 clamp(24px,5vw,48px)}
+.hero img{width:clamp(130px,18vw,180px);height:auto;border-radius:50%;box-shadow:0 0 0 1px #333,0 0 80px rgba(255,255,255,.08)}
+.clock{margin-top:26px}.clock small{display:block;font-size:13px;color:#777}
+.clock b{display:block;font:200 clamp(72px,13vw,140px)/1 Kanit,sans-serif;letter-spacing:-4px;font-variant-numeric:tabular-nums}
+.clock span{color:#999}
+.days{display:flex;justify-content:center;gap:clamp(6px,2vw,22px);overflow-x:auto;scrollbar-width:none;border-bottom:1px solid #222;margin-bottom:28px}
+.day{flex:none;padding:10px 8px 14px;display:grid;gap:0;text-align:center;line-height:1.15;color:#777;border-bottom:2px solid transparent;margin-bottom:-1px}
+.day b{font:300 30px/1.1 Kanit,sans-serif}.day small{font-size:12px}
+.day[aria-pressed=true]{color:#fff;border-bottom-color:#fff}.day:hover{color:#ccc}
+.ph{text-align:center;margin-bottom:22px}.ph h2{font-size:clamp(24px,3.4vw,32px);font-weight:300}.ph>span{display:block;font-size:13px;color:#888;margin-top:6px}#count{color:#fff;font-weight:400;margin-left:14px;font-size:.62em;vertical-align:middle;border:1px solid #fff;border-radius:99px;padding:3px 14px 3px 28px;position:relative;white-space:nowrap}#count:empty{display:none}#count::before{content:"";position:absolute;left:12px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:#fff;animation:pulse 1.6s infinite}@keyframes pulse{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){#count::before{animation:none}}
+.legend{justify-content:center;color:#888;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.slot{border:1px solid #fff;padding:26px 14px;text-align:center;display:grid;gap:8px;transition:background .2s,color .2s}
+.slot:hover{background:#fff;color:#000}
+.slot b{font:200 40px/1 Kanit,sans-serif;font-variant-numeric:tabular-nums}.slot b em{display:block;font-size:15px;color:#888;margin-top:6px}
+.slot span{font-size:12px;letter-spacing:3px;color:#bbb}
+.slot.full,.slot.past{border-color:#2a2a2a;color:#555}.slot.full:hover,.slot.past:hover{background:none;color:#555}
+.note{border:1px solid #333;color:#bbb;padding:12px 14px;margin:0 0 14px;text-align:center}.closed{grid-column:1/-1;text-align:center;color:#777;padding:30px;border:1px solid #222}
+.tag{text-align:center;font-size:13px;color:#777;max-width:620px;margin:44px auto 0;line-height:1.9}
+#contact{position:fixed;left:0;right:0;bottom:0;z-index:5;background:#fff;color:#000}
+#contact .call{max-width:1000px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#contact .call small{color:#555}#contact b{font:500 24px/1.2 Kanit,sans-serif}#contact span{font-size:13px;color:#555}
+.admin{border-top-color:#333}input,select{border-color:#444}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="bar"><h1 id="shopName">PJ Exclusive Car Detailing</h1><span>คิวว่าง 7 วันทำการ</span></div>
+<div class="hero"><img src="logo-bw.png" alt="โลโก้ PJ"><div class="clock"><small>เวลาปัจจุบัน</small><b id="clock">--:--</b><span id="todayTxt"></span></div></div>
+<div class="days" id="days"></div>
+<div class="ph"><h2><span id="dayTitle">วันนี้</span><span id="count"></span></h2><span><span id="hours"></span></span><div class="legend" id="legend" hidden><span><i></i>ว่าง</span><span><i style="opacity:.3;background:currentColor"></i>เต็ม / ผ่านไปแล้ว</span></div></div>
+<div id="status" class="note">กำลังโหลดคิวล่าสุด…</div><div id="grid" class="grid"></div>
+<p class="tag">หากคุณกำลังมองหาร้านที่ดูแลรถของคุณ เหมือนดูแลรถของตัวเอง PJ Exclusive Car Detailing คือ ความสบายใจที่สัมผัสได้ ตั้งแต่วินาทีแรกที่ฝากกุญแจ</p>
+
+</div>
+<div id="contact"></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const DEF={name:'PJ Exclusive Car Detailing',who:'คุณแจ๊ค',phone:'081-861-9765',line:'',open:'08:30',close:'17:30',brk1:'12:00',brk2:'13:00',slot:90,bays:1,off:[0]};
+const WD=['อา.','จ.','อ.','พ.','พฤ.','ศ.','ส.'];
+const SVC=['ล้างสี + ดูดฝุ่น','ล้างสีอย่างเดียว','ล้าง + เคลือบสี','ล้างห้องเครื่อง','ซักเบาะ'];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parse=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const toMin=t=>{const[h,m]=String(t||'0:0').split(':').map(Number);return h*60+(m||0)};
+const toT=m=>pad(Math.floor(m/60))+':'+pad(m%60);
+const thDate=s=>parse(s).toLocaleDateString('th-TH',{weekday:'long',day:'numeric',month:'long'});
+
+let cfg={...DEF},days={},priv=null,sel='',db=null,canEdit=false,admin=false,loaded=false,unPriv=null;
+
+function toast(t){const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(toast.h);toast.h=setTimeout(()=>e.style.display='none',2600)}
+
+function dateList(){const a=[],d=new Date();while(a.length<7){if(d.getDay()!==0)a.push(ymd(d));d.setDate(d.getDate()+1)}return a}
+function slots(){const a=[],st=Math.max(15,+cfg.slot||60),o=toMin(cfg.open),c=toMin(cfg.close),b1=cfg.brk1?toMin(cfg.brk1):0,b2=cfg.brk2?toMin(cfg.brk2):0;
+  const per=b2>b1&&b1>o&&b2<c?[[o,b1],[b2,c]]:[[o,c]];
+  for(const[s,e]of per)for(let m=s;m+st<=e;m+=st)a.push(toT(m));return a}
+function isOff(date){const d=days[date];if(d&&typeof d.closed==='boolean')return d.closed;return (cfg.off||[]).includes(parse(date).getDay())}
+
+function renderDays(){
+  const today=ymd(new Date());
+  $('days').innerHTML=dateList().map(d=>{const dt=parse(d);return `<button class="day${isOff(d)?' off':''}" aria-pressed="${d===sel}" data-d="${d}"><small>${d===today?'วันนี้':WD[dt.getDay()]}</small><b>${dt.getDate()}</b><small>${dt.toLocaleDateString('th-TH',{month:'short'})}</small></button>`}).join('');
+}
+
+function render(){
+  $('shopName').textContent=cfg.name||DEF.name;
+  renderDays();
+  $('dayTitle').textContent=sel===ymd(new Date())?'วันนี้':thDate(sel);
+  const g=$('grid');
+  if(isOff(sel)){$('count').textContent='';g.innerHTML=`<div class="closed" style="grid-column:1/-1">ร้านปิดวันนี้</div>`}
+  else{
+    const busy=(days[sel]&&days[sel].busy)||{},bays=Math.max(1,+cfg.bays||1),now=new Date(),isToday=sel===ymd(now),nm=now.getHours()*60+now.getMinutes();
+    const out=slots().map(t=>{
+      const used=Math.min(bays,+busy[t]||0),left=bays-used,past=isToday&&toMin(t)+(+cfg.slot||60)<=nm;
+      let cls='',txt;
+      if(past){cls='past';txt='ผ่านไปแล้ว'}
+      else if(!loaded){cls='full';txt='—'}
+      else if(left<=0){cls='full';txt='เต็ม'}
+      else if(left<bays&&left===1){cls='few';txt='เหลือ 1 ช่อง'}
+      else txt=bays>1?`ว่าง ${left} ช่อง`:'ว่าง';
+      const n=admin&&priv?(priv.list||[]).filter(b=>b.t===t).length:0;
+      const html=`<button class="slot ${cls}" data-t="${t}"><b>${t}<em>– ${toT(toMin(t)+(+cfg.slot||60))}</em></b><span>${txt}${admin&&n?` · ${n} คิว`:''}</span></button>`;
+      return admin||!cls?html:''}).filter(Boolean);
+    $('count').textContent=loaded&&!admin?(out.length?`ว่าง ${out.length} คิว`:'เต็มแล้ว'):'';
+    g.innerHTML=out.length?out.join(''):`<div class="closed" style="grid-column:1/-1">${loaded?'วันนี้ไม่มีเวลาว่างแล้ว ลองเลือกวันอื่น':'กำลังโหลด…'}</div>`;
+  }
+  $('legend').hidden=!admin;
+  $('contact').innerHTML=cfg.phone?`<a class="call" href="tel:${esc(cfg.phone.replace(/[^0-9+]/g,''))}"><small><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>โทรจองคิว</small><b>${esc(cfg.phone)}</b><span>${esc(cfg.who||'')}${cfg.line?' · LINE '+esc(cfg.line):''}</span></a>`:'';
+  $('hours').textContent=`เปิด ${cfg.open}–${cfg.close} น.${cfg.brk1&&cfg.brk2?' · พักเที่ยง '+cfg.brk1+'–'+cfg.brk2:''}${(cfg.off||[]).length?' · หยุด'+cfg.off.map(i=>WD[i]).join(' '):''}`;
+}
+
+const SHEET='14uhYW3_nB86kv4Oh-QWfucLYHJfjYXqf30Ehez-h94Y';
+const URL_CSV='https://docs.google.com/spreadsheets/d/'+SHEET+'/gviz/tq?tqx=out:csv&headers=1&sheet='+encodeURIComponent('คิว');
+function csv(t){const rows=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===','){r.push(f);f=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;r.push(f);rows.push(r);r=[];f=''}else f+=c}if(f||r.length){r.push(f);rows.push(r)}return rows}
+let fails=0;
+async function load(){
+  try{
+    const res=await fetch(URL_CSV+'&t='+Date.now(),{cache:'no-store'});
+    if(!res.ok)throw new Error(res.status);
+    const rows=csv(await res.text());if(!rows.length)throw new Error('empty');
+    const head=rows[0].map(h=>h.trim()),times=slots(),d={};
+    const col=t=>{const i=head.indexOf(t);return i>=0?i:2+times.indexOf(t)};
+    const ci=head.findIndex(h=>h.includes('ปิด'));
+    for(const r of rows.slice(1)){
+      const date=(r[0]||'').trim();if(!/^\d{4}-\d{2}-\d{2}$/.test(date))continue;
+      const busy={};times.forEach(t=>{if((r[col(t)]||'').trim())busy[t]=1});
+      d[date]={busy};if(ci>=0&&(r[ci]||'').trim())d[date].closed=true;
+    }
+    days=d;loaded=true;fails=0;$('status').hidden=true;render();
+  }catch(e){fails++;if(!loaded){$('status').hidden=false;$('status').textContent='ยังโหลดคิวไม่ได้ กรุณาโทรสอบถามคิวกับร้าน'}}
+}
+$('days').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;sel=b.dataset.d;render()});
+function tick(){const n=new Date();$('clock').innerHTML=pad(n.getHours())+'<i>:</i>'+pad(n.getMinutes());$('todayTxt').textContent=n.toLocaleDateString('th-TH',{weekday:'long',day:'numeric',month:'long',year:'numeric'})}
+tick();setInterval(tick,5000);
+sel=dateList()[0];
+render();
+load();setInterval(load,60000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+
+}
+</script>
+</body>
+</html>
