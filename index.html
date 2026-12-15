@@ -62,6 +62,7 @@ dialog{border:1px solid #000;padding:0;width:min(520px,calc(100vw - 24px));backg
 #callDlg .tel{display:flex;align-items:center;justify-content:center;gap:10px;background:#fff;color:#000;text-decoration:none;min-height:56px;font:500 22px Kanit,sans-serif}
 #callDlg .tel svg{width:20px;height:20px;fill:none;stroke:#000;stroke-width:1.8}
 #callDlg .who{display:block;margin-top:10px;color:#999;font-size:14px}
+#callDlg .line{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;min-height:52px;border:1px solid #fff;color:#fff;text-decoration:none;font:500 18px Kanit,sans-serif}
 #callDlg button{margin-top:14px;color:#bbb;width:100%;border:1px solid #333}
 body:not(.adm) .slot:not(.full):not(.past){cursor:pointer}
 .slot:not(.full):not(.past) span::after{content:" · แตะเพื่อโทรจอง";letter-spacing:0;color:#888}
@@ -98,7 +99,7 @@ body:not(.adm) .slot:not(.full):not(.past){cursor:pointer}
 
 </div>
 <div id="contact"></div>
-<dialog id="callDlg"><div class="in"><small id="cdDay"></small><h3 id="cdTime"></h3><p>ว่างอยู่ โทรหาร้านเพื่อจองคิวนี้</p><a class="tel" id="cdTel" href="tel:0818619765"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span id="cdNum">081-861-9765</span></a><span class="who" id="cdWho">คุณแจ๊ค</span><button type="button" id="cdClose">ปิด</button></div></dialog>
+<dialog id="callDlg"><div class="in"><small id="cdDay"></small><h3 id="cdTime"></h3><p>ว่างอยู่ โทรหาร้านเพื่อจองคิวนี้</p><a class="tel" id="cdTel" href="tel:0818619765"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span id="cdNum">081-861-9765</span></a><span class="who" id="cdWho">คุณแจ๊ค</span><a class="line" id="cdLine" hidden target="_blank" rel="noopener">แอด LINE <span id="cdLineId"></span></a><button type="button" id="cdClose">ปิด</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -180,6 +181,7 @@ async function load(){
 $('grid').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b||b.classList.contains('full')||b.classList.contains('past'))return;
   const t=b.dataset.t;$('cdDay').textContent=(sel===ymd(new Date())?'วันนี้ · ':'')+thDate(sel);$('cdTime').textContent=t+' – '+toT(toMin(t)+(+cfg.slot||60));
   $('cdNum').textContent=cfg.phone;$('cdTel').href='tel:'+cfg.phone.replace(/[^0-9+]/g,'');$('cdWho').textContent=cfg.who||'';
+  const L=(cfg.line||'').trim();$('cdLine').hidden=!L;if(L){$('cdLineId').textContent=L;$('cdLine').href='https://line.me/R/ti/p/'+encodeURIComponent(L.startsWith('@')?L:'@'+L)}
   const d=$('callDlg');if(d.showModal)d.showModal();else location.href=$('cdTel').href});
 $('cdClose').onclick=()=>$('callDlg').close();
 $('callDlg').addEventListener('click',e=>{if(e.target===$('callDlg'))$('callDlg').close()});
